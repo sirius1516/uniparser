@@ -1,0 +1,14 @@
+# cache
+__pycache__/
+
+# IDE settings
+.vscode/
+
+# test result
+product.json
+
+# Virtual environment
+.venv/
+
+# secrects
+.env
